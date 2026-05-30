@@ -1,0 +1,22 @@
+{
+  "name": "819海商法 · 考研学习工具",
+  "short_name": "海商法",
+  "description": "上海海事大学819海商法+623法学综合考研备考工具",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1E36",
+  "theme_color": "#0B1E36",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
